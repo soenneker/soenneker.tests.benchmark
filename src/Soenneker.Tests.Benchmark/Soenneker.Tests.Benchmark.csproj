@@ -46,6 +46,6 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Soenneker.Benchmarking.Extensions.Summary" Version="11.0.298" />
+        <PackageReference Include="Soenneker.Benchmarking.Extensions.Summary" Version="11.0.299" />
     </ItemGroup>
 </Project>
